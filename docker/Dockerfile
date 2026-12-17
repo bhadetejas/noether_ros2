@@ -1,4 +1,4 @@
-ARG DISTRO=humble
+ARG DISTRO=jazzy
 FROM ros:${DISTRO}
 ARG DISTRO
 
